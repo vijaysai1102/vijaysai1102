@@ -9,118 +9,118 @@
   <img src="./assets/hero-light.svg" alt="building autonomous AI systems that run without me" width="760" />
 </picture>
 
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Full--Time%20%C2%B7%20US-0D9488?style=flat-square)
-![Location](https://img.shields.io/badge/Texas%2C%20USA-Open%20to%20relocation-475569?style=flat-square&logo=googlemaps&logoColor=white)
-![Education](https://img.shields.io/badge/M.S.%20Computer%20Science-UNT%20%C2%B7%20GPA%204.0-475569?style=flat-square&logo=googlescholar&logoColor=white)
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Available%20Now%20%C2%B7%20Full--Time-0D9488?style=flat-square)
+![Location](https://img.shields.io/badge/Denton%2C%20TX-United%20States-475569?style=flat-square&logo=googlemaps&logoColor=white)
+![Education](https://img.shields.io/badge/M.S.%20Computer%20Science-UNT%20%C2%B7%20May%202026%20%C2%B7%20GPA%204.0-475569?style=flat-square&logo=googlescholar&logoColor=white)
+
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vijaysaichigullapally1@gmail.com)
 
 </div>
 
-I build AI products end to end: the LLM features users touch, the Python and TypeScript services behind them, and the data pipelines that prove they work. I'm looking for a full-time **AI Full Stack**, **AI/ML** or **GenAI Engineer** role in the US where I can ship from day one.
+## About
 
-## What I bring to a team
+I'm Vijay Sai Chigullapally, recently completed my M.S. in Computer Science at the University of North Texas (4.0 GPA). I build end-to-end intelligent systems, focusing on agentic AI, autonomous LLM workflows, and data pipelines that run reliably in production. My work spans designing and optimizing deep learning architectures, data pipelines and scheduled autonomous multi-agent systems.
 
-| | Proof |
-|---|---|
-| **Ship production AI fast** | **301 merged pull requests in 9 weeks** at NovaChat AI, across a Python backend and a Next.js dashboard |
-| **Tie AI work to revenue** | A human-in-the-loop review console whose paid messages convert at **42% vs 6.6%** for AI-only offers (**6.3×**) |
-| **Run AI at scale** | Scheduled AI messaging that delivered **~2.9M messages** across 4,400+ automated runs |
-| **Build data people can trust** | An hourly earnings sync over a **214K-row** sales ledger for 270+ accounts, with a reconcile check that proves the numbers agree |
-| **Take a product from zero to users** | Co-founded **Megatron**: 10 releases in 4 weeks, 335 downloads, macOS + Windows installers, 115 test files in CI |
-| **ML depth, not just APIs** | PyTorch research at UNT, and a ResNet50 X-ray classifier at **98.2% recall**, deployed live |
+## Currently
 
-## Featured work
+```console
+$ cat now.md
 
-### [Megatron](https://github.com/Megatron-HQ/Megatron) &nbsp;·&nbsp; desktop control center for Claude Code
-
-<a href="https://www.getmegatron.app/"><img src="./assets/megatron-app.png" alt="Megatron's skill inventory: lint status, source, token estimates and usage for each Claude Code skill" width="100%" /></a>
-
-A local-first desktop app that inventories Claude Code skills, plugins and MCP servers, lints them, and turns session transcripts into usage, token and cost analytics. No telemetry and no LLM calls: everything is indexed on your machine.
-
-- **My role:** co-founder; wrote ~59% of the app's commits and built [getmegatron.app](https://www.getmegatron.app/) almost entirely, including a live in-browser demo that runs the real interface on sample data.
-- **Built:** a multi-source skill scanner with five deterministic lint rules, a transcript-ingestion pipeline with double-count-safe cost attribution, an 8-panel usage dashboard, and plugin/MCP management through the Claude CLI.
-- **Shipped:** v0.1.0 → v0.6.1 in four weeks, a Homebrew cask, a one-line installer, a Windows installer, auto-updates, and 4 CI workflows.
-- **Stack:** Electron · React 19 · TypeScript · SQLite · Tailwind CSS v4
-
-```sh
-brew install --cask megatron-hq/tap/megatron
+▸ building   Megatron  —  desktop control center for Claude Code skills
+             Electron 39 + React 19 + SQLite, local-first linter & indexer
+▸ shipping   PingBack  —  desktop alerts for AI coding agents (npm: pingback-cli)
+             background monitor alerting when Claude Code needs attention
+▸ open to    AI/ML · GenAI · Data Engineering roles (US, full-time)
 ```
 
-### NovaChat AI &nbsp;·&nbsp; AI chat platform for 700+ creators <sub>(private codebase)</sub>
 
-As an AI Full Stack Engineer I merged 301 pull requests between October and December 2026, in a Python/FastAPI backend and a TypeScript/Next.js dashboard on Supabase Postgres.
 
-- **Human Review console:** reviewers step into live AI conversations with AI-drafted replies, translation, saved scripts and timed per-fan AI pauses. Paid messages sent from review convert at 42% vs 6.6% for AI-only offers, at about twice the price and 12× the revenue per message.
-- **Mass Messages, built end to end:** scheduled AI-written messages that read one-to-one, adopted by 29 creators. They grew from 3 to ~1,460 automated runs a week in five weeks and delivered ~2.9M messages.
-- **Account Analytics:** bounded Postgres functions, an hourly earnings sync and a read-only reconcile check so cards, charts and lists always agree.
-- **Fan sync:** rebuilt around a new sync covering 35K+ subscribers and 95K+ followers across 350+ creator accounts, with a per-fan AI on/off switch.
-- **Reliability and security:** Telegram alert delivery hardened to ~0.7% failure across 20.7K alerts; an internal secret required on 27 previously open backend routes, rolled out in report mode first.
+## Tech Stack
 
-### More projects
+**GenAI & LLM Systems**
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**F1 Regulations RAG**](https://github.com/vijaysai1102/F1_Spec_RAG_Agent) · [demo](https://f1-spec-rag-agent.streamlit.app/) | Answers questions on the 2026 and 2027 FIA technical rules with article-level citations to the official PDFs | Gemini · ChromaDB · Streamlit |
-| [**Silver Predictor**](https://github.com/vijaysai1102/silver-predictor) · [live](https://vijaysai1102.github.io/silver-predictor/) | Five LLM specialist agents plus an XGBoost ensemble publish a forecast every weekday, fully automated | XGBoost · Groq · GitHub Actions |
-| [**PneumoNet**](https://github.com/vijaysai1102/Biomedical_Image_Classifier) · [demo](https://huggingface.co/spaces/Vijaysai16/pneumonet) | Pneumonia detection from chest X-rays (98.2% recall, ~0.975 ROC-AUC), explained with Grad-CAM, SHAP and LIME | PyTorch · ResNet50 · Gradio |
-| [**Living Campus**](https://github.com/vijaysai1102/Living-Campus) · [demo](https://vijaysai1102-ai-npc-agent-app-fjs6j1.streamlit.app/) | AI characters with persistent memory, emotions and relationships that change with every conversation | Groq · SQLite · Streamlit |
-| [**New-grad Job Scanner**](https://github.com/vijaysai1102/newgrad-job-scanner) | Agent skill that scans ~85K live postings across ~1,300 ATS boards for genuinely new early-career roles | Python · ATS APIs |
-| [**PingBack**](https://github.com/vijaysai1102/PingBack) | Desktop alerts when Claude Code needs you, on Windows and macOS; published on npm as `pingback-cli` | TypeScript · Node CLI |
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-334155?style=flat-square)
+![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent%20Systems-334155?style=flat-square)
+![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-1F2937?style=flat-square&logo=anthropic&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq%20%2F%20Llama-334155?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1F2937?style=flat-square&logo=huggingface&logoColor=FFD21E)
+![Vector DBs](https://img.shields.io/badge/Vector%20DBs%20%C2%B7%20ChromaDB-334155?style=flat-square)
 
-## Recently shipped
+**Machine Learning & Deep Learning**
 
-<!-- recently-shipped:start -->
-<table><tr><td valign="top" width="50%">
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-334155?style=flat-square)
+![PyMC](https://img.shields.io/badge/PyMC%20%C2%B7%20Bayesian-334155?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-**Latest releases**
+**Data Engineering**
 
-- [Megatron v0.6.1](https://github.com/Megatron-HQ/Megatron/releases/tag/v0.6.1) · Dec 3, 2026
-- [Megatron v0.5.1](https://github.com/Megatron-HQ/Megatron/releases/tag/v0.5.1) · Nov 25, 2026
-- [Megatron v0.5.0](https://github.com/Megatron-HQ/Megatron/releases/tag/v0.5.0) · Nov 24, 2026
-- [PingBack v0.1.0](https://github.com/vijaysai1102/PingBack/releases/tag/v0.1.0) · Aug 13, 2026
-- [world-cup-2026-cst-tracker v1.1.0](https://github.com/vijaysai1102/world-cup-2026-cst-tracker/releases/tag/v1.1.0) · May 29, 2026
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-</td><td valign="top" width="50%">
+**Cloud, MLOps & Tooling**
 
-**Recently updated**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-- [silver-predictor](https://github.com/vijaysai1102/silver-predictor) · Automated multi-agent daily silver price predictor (SI=F +…
-- [F1_Spec_RAG_Agent](https://github.com/vijaysai1102/F1_Spec_RAG_Agent) · Ask questions about the 2026 and 2027 FIA Formula 1 Technic…
-- [PingBack](https://github.com/vijaysai1102/PingBack) · Never miss when Claude Code needs you. PingBack runs locall…
-- [Living-Campus](https://github.com/vijaysai1102/Living-Campus) · AI-powered NPC chat set on a university campus. NPCs rememb…
-- [Megatron](https://github.com/Megatron-HQ/Megatron) · Megatron: The local-first desktop app for tracking and mana…
-
-</td></tr></table>
-<!-- recently-shipped:end -->
-
-<sub>Updated daily by a GitHub Action from public releases and repositories.</sub>
-
-## Experience
-
-- **NovaChat AI** · AI Full Stack Engineer · 2026 · 301 merged PRs across AI messaging, human review, analytics and fan sync
-- **University of North Texas** · Research Assistant, Machine Learning · 2025–2026 · CNN and Transformer optimization in PyTorch, with quantization and pruning for edge inference
-- **Saras Analytics** · Software Engineer (incl. internship) · 2022–2024 · Node.js/TypeScript services and Kafka pipelines over 100M+ e-commerce records
-
-## Stack
-
-**AI & LLMs** · LLM agents · RAG · Model Context Protocol · LangChain · Gemini · Claude · Groq · ChromaDB<br>
-**ML** · Python · PyTorch · TensorFlow · scikit-learn · XGBoost · PyMC<br>
-**Full stack** · TypeScript · React · Next.js · Node.js · FastAPI · Electron · Tailwind CSS<br>
-**Data & cloud** · PostgreSQL · Supabase · SQLite · Snowflake · BigQuery · Kafka · Spark · dbt · AWS · GCP · Docker · GitHub Actions
-
-## Education
-
-**M.S. Computer Science**, University of North Texas · May 2026 · GPA 4.0<br>
-**B.Tech Computer Science** (minor in Data Science), Mahatma Gandhi Institute of Technology · 2024 · GPA 3.8
-
-Certifications: Model Context Protocol: Hands-On with Agentic AI · Machine Learning with Python · ETL in Python and SQL
+## GitHub Activity
 
 <div align="center">
 
-### Let's build something
+<img src="./assets/activity-graph.svg" alt="Contribution activity graph for vijaysai1102" width="100%" />
 
-I'm available for full-time roles in the US and open to relocation. Email is the fastest way to reach me.
+<img src="./assets/metrics.svg" alt="Most used languages and code volume, generated daily in this repository" width="480" />
+
+</div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vijaysai1102/vijaysai1102/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vijaysai1102/vijaysai1102/output/github-snake.svg"/>
+  <img alt="github-snake" src="https://raw.githubusercontent.com/vijaysai1102/vijaysai1102/output/github-snake.svg"/>
+</picture>
+
+</div>
+
+## Education
+
+**M.S. Computer Science** · University of North Texas, Denton TX · *Graduated May 2026* · **GPA 4.0 / 4.0**
+
+Certifications: Model Context Protocol (MCP) — Hands-On with Agentic AI · Machine Learning with Python: Foundations · ETL in Python and SQL
+
+## Let's Talk
+
+I'm available immediately for full-time **AI / Machine Learning Engineer**, **GenAI Engineer**, and **Data Engineer** roles in the US, and open to relocation. The fastest way to reach me is email — I reply to everything.
+
+<div align="center">
 
 [![Email](https://img.shields.io/badge/vijaysaichigullapally1@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vijaysaichigullapally1@gmail.com)
 
+<sub>
+
+*Building AI systems that run without me.*
+
+![Profile views](https://komarev.com/ghpvc/?username=vijaysai1102&style=flat-square&color=475569&label=Profile%20views&abbreviated=true)
+
+</sub>
+
 </div>
+
+
