@@ -30,6 +30,7 @@ START_MARKER = "<!-- recently-shipped:start -->"
 END_MARKER = "<!-- recently-shipped:end -->"
 README_PATH = Path(__file__).resolve().parent.parent / "README.md"
 REQUEST_TIMEOUT_SECONDS = 20
+DESCRIPTION_MAX_LENGTH = 60
 
 
 @dataclass(frozen=True)
@@ -60,6 +61,11 @@ def fetch_json(path: str, token: str | None) -> list[dict]:
 
 def to_date(timestamp: str) -> str:
     return datetime.fromisoformat(timestamp.replace("Z", "+00:00")).date().isoformat()
+
+
+def display_date(iso_date: str) -> str:
+    parsed = datetime.fromisoformat(iso_date)
+    return f"{parsed:%b} {parsed.day}, {parsed.year}"
 
 
 def parse_releases(repository: str, payload: list[dict]) -> list[Release]:
@@ -101,13 +107,13 @@ def short_name(full_name: str) -> str:
     return full_name.split("/", 1)[1]
 
 
-def shorten(text: str, limit: int = 90) -> str:
+def shorten(text: str, limit: int = DESCRIPTION_MAX_LENGTH) -> str:
     return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
 
 
 def render_section(releases: list[Release], repositories: list[Repository]) -> str:
     release_lines = [
-        f"- [{short_name(release.repository)} {release.tag}]({release.url}) · {release.published_on}"
+        f"- [{short_name(release.repository)} {release.tag}]({release.url}) · {display_date(release.published_on)}"
         for release in releases
     ]
     repository_lines = [

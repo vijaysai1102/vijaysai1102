@@ -74,21 +74,21 @@ As an AI Full Stack Engineer I merged 301 pull requests between October and Dece
 
 **Latest releases**
 
-- [Megatron v0.6.1](https://github.com/Megatron-HQ/Megatron/releases/tag/v0.6.1) · 2026-12-03
-- [Megatron v0.5.1](https://github.com/Megatron-HQ/Megatron/releases/tag/v0.5.1) · 2026-11-25
-- [Megatron v0.5.0](https://github.com/Megatron-HQ/Megatron/releases/tag/v0.5.0) · 2026-11-24
-- [PingBack v0.1.0](https://github.com/vijaysai1102/PingBack/releases/tag/v0.1.0) · 2026-08-13
-- [world-cup-2026-cst-tracker v1.1.0](https://github.com/vijaysai1102/world-cup-2026-cst-tracker/releases/tag/v1.1.0) · 2026-05-29
+- [Megatron v0.6.1](https://github.com/Megatron-HQ/Megatron/releases/tag/v0.6.1) · Dec 3, 2026
+- [Megatron v0.5.1](https://github.com/Megatron-HQ/Megatron/releases/tag/v0.5.1) · Nov 25, 2026
+- [Megatron v0.5.0](https://github.com/Megatron-HQ/Megatron/releases/tag/v0.5.0) · Nov 24, 2026
+- [PingBack v0.1.0](https://github.com/vijaysai1102/PingBack/releases/tag/v0.1.0) · Aug 13, 2026
+- [world-cup-2026-cst-tracker v1.1.0](https://github.com/vijaysai1102/world-cup-2026-cst-tracker/releases/tag/v1.1.0) · May 29, 2026
 
 </td><td valign="top" width="50%">
 
 **Recently updated**
 
-- [silver-predictor](https://github.com/vijaysai1102/silver-predictor) · Automated multi-agent daily silver price predictor (SI=F + SLV) — XGBoost ensemble + 5 LL…
-- [F1_Spec_RAG_Agent](https://github.com/vijaysai1102/F1_Spec_RAG_Agent) · Ask questions about the 2026 and 2027 FIA Formula 1 Technical Regulations with article an…
-- [PingBack](https://github.com/vijaysai1102/PingBack) · Never miss when Claude Code needs you. PingBack runs locally in the background and sends…
-- [Living-Campus](https://github.com/vijaysai1102/Living-Campus) · AI-powered NPC chat set on a university campus. NPCs remember you, feel emotions and evol…
-- [Megatron](https://github.com/Megatron-HQ/Megatron) · Megatron: The local-first desktop app for tracking and managing your Claude Code setup.
+- [silver-predictor](https://github.com/vijaysai1102/silver-predictor) · Automated multi-agent daily silver price predictor (SI=F +…
+- [F1_Spec_RAG_Agent](https://github.com/vijaysai1102/F1_Spec_RAG_Agent) · Ask questions about the 2026 and 2027 FIA Formula 1 Technic…
+- [PingBack](https://github.com/vijaysai1102/PingBack) · Never miss when Claude Code needs you. PingBack runs locall…
+- [Living-Campus](https://github.com/vijaysai1102/Living-Campus) · AI-powered NPC chat set on a university campus. NPCs rememb…
+- [Megatron](https://github.com/Megatron-HQ/Megatron) · Megatron: The local-first desktop app for tracking and mana…
 
 </td></tr></table>
 <!-- recently-shipped:end -->

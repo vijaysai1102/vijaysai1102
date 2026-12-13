@@ -60,15 +60,21 @@ class OrderingTest(unittest.TestCase):
 class RenderTest(unittest.TestCase):
     def test_shortens_long_descriptions(self):
         text = "x" * 200
-        self.assertEqual(len(updater.shorten(text)), 90)
+        self.assertEqual(len(updater.shorten(text)), updater.DESCRIPTION_MAX_LENGTH)
         self.assertTrue(updater.shorten(text).endswith("…"))
+
+    def test_short_descriptions_are_unchanged(self):
+        self.assertEqual(updater.shorten("Daily forecasts"), "Daily forecasts")
+
+    def test_display_date_is_human_readable(self):
+        self.assertEqual(updater.display_date("2026-12-03"), "Dec 3, 2026")
 
     def test_render_lists_both_columns(self):
         section = updater.render_section(
             [updater.Release("Megatron-HQ/Megatron", "v0.6.1", "https://r", "2026-12-03")],
             [updater.Repository("vijaysai1102/silver-predictor", "Daily forecasts", "https://s", "2026-12-08")],
         )
-        self.assertIn("- [Megatron v0.6.1](https://r) · 2026-12-03", section)
+        self.assertIn("- [Megatron v0.6.1](https://r) · Dec 3, 2026", section)
         self.assertIn("- [silver-predictor](https://s) · Daily forecasts", section)
 
 
