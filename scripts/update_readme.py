@@ -141,6 +141,38 @@ def parse_service_count(readme: str) -> dict[str, str]:
     return {"fulfillops_services": format_count(len(services))}
 
 
+def parse_stock_race(readme: str) -> dict[str, str]:
+    race = find(r"^\| (\d+) orders at once for (\d+) units \| (\d+) confirmed, \d+ failed, (\d+) oversold \|", readme)
+    orders, units, confirmed, oversold = race.groups()
+    return {
+        "fulfillops_orders": orders,
+        "fulfillops_units": units,
+        "fulfillops_confirmed": confirmed,
+        "fulfillops_oversold": "none" if oversold == "0" else oversold,
+    }
+
+
+def parse_backtest(readme: str) -> dict[str, str]:
+    accuracy = find(r"^\| Directional accuracy \| \**([\d.]+%)\** \| ([\d.]+)%", readme)
+    return {"silver_accuracy": accuracy.group(1), "silver_baseline": f"{float(accuracy.group(2)):g}%"}
+
+
+def parse_forecast_scores(readme: str) -> dict[str, str]:
+    """Read R², the last column, for the strongest and weakest targets."""
+    row = r"^\| {target}[^|]*\|(?:[^|]*\|){{3}} \**(-?[\d.]+)\** \|"
+    return {
+        "weather_temperature": find(row.format(target="Temperature"), readme).group(1),
+        "weather_precipitation": find(row.format(target="Precipitation"), readme).group(1),
+    }
+
+
+def parse_job_boards(readme: str) -> dict[str, str]:
+    return {
+        "scanner_boards": find(r"roughly ([\d,]+) Ashby", readme).group(1),
+        "scanner_postings": find(r"sees (\d+)[–-]\d+k live postings", readme).group(1) + "k+",
+    }
+
+
 def parse_rulebooks(readme: str) -> dict[str, str]:
     rulebooks = re.findall(r"^\| (\d{4}) \| \[Section C, Issue (\d+)", readme, re.MULTILINE)
     if not rulebooks:
@@ -212,6 +244,10 @@ SOURCES = {
     "PingBack on npm": pingback_version,
     "LedgerFlow load test": lambda: parse_history_latency(fetch_file("LedgerFlow", "docs/performance-results.md")),
     "FulfillOps services": lambda: parse_service_count(fetch_file("FulfillOps", "README.md")),
+    "FulfillOps stock race": lambda: parse_stock_race(fetch_file("FulfillOps", "README.md")),
+    "Silver Predictor backtest": lambda: parse_backtest(fetch_file("silver-predictor", "README.md")),
+    "WeatherScope scores": lambda: parse_forecast_scores(fetch_file("WeatherScope-AI", "README.md")),
+    "Job scanner coverage": lambda: parse_job_boards(fetch_file("newgrad-job-scanner", "README.md")),
     "F1 rulebooks": lambda: parse_rulebooks(fetch_file("F1_Spec_RAG_Agent", "README.md")),
     "PneumoNet recall": lambda: parse_recall(fetch_file("Biomedical_Image_Classifier", "README.md")),
     "Living Campus traits": lambda: parse_character_traits(fetch_file("Living-Campus", "README.md")),

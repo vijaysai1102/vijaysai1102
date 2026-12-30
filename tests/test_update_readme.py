@@ -47,6 +47,25 @@ class ParserTests(unittest.TestCase):
         readme = "| `api-gateway` | 8080 |\n| `order-service` | 8084 |\n| `frontend` | 3000 |\n"
         self.assertEqual(updater.parse_service_count(readme), {"fulfillops_services": "Two"})
 
+    def test_stock_race_reports_no_overselling_in_words(self):
+        readme = "| 200 orders at once for 50 units | 50 confirmed, 150 failed, 0 oversold |\n"
+        self.assertEqual(updater.parse_stock_race(readme)["fulfillops_oversold"], "none")
+        self.assertEqual(updater.parse_stock_race(readme)["fulfillops_orders"], "200")
+
+    def test_backtest_reads_model_and_baseline(self):
+        readme = "| Directional accuracy | **52.2%** | 50.0% |\n"
+        self.assertEqual(updater.parse_backtest(readme), {"silver_accuracy": "52.2%", "silver_baseline": "50%"})
+
+    def test_forecast_scores_read_the_last_column(self):
+        readme = "| Temperature (°C) | ARIMA | 0.249 | 0.321 | **0.936** |\n| Precipitation (mm) | ARIMA | 0.024 | 0.031 | 0.010 |\n"
+        self.assertEqual(
+            updater.parse_forecast_scores(readme), {"weather_temperature": "0.936", "weather_precipitation": "0.010"}
+        )
+
+    def test_job_boards(self):
+        readme = "feed, and roughly 1,300 Ashby, Lever\ntypical run sees 85–90k live postings."
+        self.assertEqual(updater.parse_job_boards(readme), {"scanner_boards": "1,300", "scanner_postings": "85k+"})
+
     def test_recall_comes_from_the_resnet_row(self):
         readme = "| Baseline CNN | 74% | ~82% | ~88% | ~85% |\n| ResNet50 (fine-tuned) | 92% | 90.5% | 98.2% | 94.2% |\n"
         self.assertEqual(updater.parse_recall(readme), {"pneumonet_recall": "98.2%"})
