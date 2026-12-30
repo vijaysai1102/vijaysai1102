@@ -1,126 +1,108 @@
-<div align="center">
-
-# Vijay Sai Chigullapally
-
-**AI Full Stack Engineer** &nbsp;·&nbsp; LLM products, agentic systems &amp; the data behind them
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <img src="./assets/hero-light.svg" alt="building autonomous AI systems that run without me" width="760" />
+  <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="./assets/header-phone-dark.svg">
+  <source media="(max-width: 1011px)" srcset="./assets/header-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="Vijay Sai Chigullapally, AI Full Stack Engineer. I care about the part after the demo: does it still work when something fails, and can I prove it's good? A diagram shows a request whose primary model fails and is answered by a fallback.">
 </picture>
 
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Available%20Now%20%C2%B7%20Full--Time-0D9488?style=flat-square)
-![Location](https://img.shields.io/badge/Denton%2C%20TX-United%20States-475569?style=flat-square&logo=googlemaps&logoColor=white)
-![Education](https://img.shields.io/badge/M.S.%20Computer%20Science-UNT%20%C2%B7%20May%202026%20%C2%B7%20GPA%204.0-475569?style=flat-square&logo=googlescholar&logoColor=white)
+I build AI products end to end: the LLM features people use, the services behind them, and the data pipelines that feed them.
 
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vijaysaichigullapally1@gmail.com)
+**Open to full-time AI full stack, AI/ML, GenAI and data engineering roles in the US.** Based in Dallas, TX, and open to relocation.<br>
+[vijaysaichigullapally1@gmail.com](mailto:vijaysaichigullapally1@gmail.com)
 
-</div>
+## Megatron
 
-## About
+**A desktop control center for Claude Code.** [Website](https://www.getmegatron.app/) · [Source](https://github.com/Megatron-HQ/Megatron)
 
-I'm Vijay Sai Chigullapally, recently completed my M.S. in Computer Science at the University of North Texas (4.0 GPA). I build end-to-end intelligent systems, focusing on agentic AI, autonomous LLM workflows, and data pipelines that run reliably in production. My work spans designing and optimizing deep learning architectures, data pipelines and scheduled autonomous multi-agent systems.
+It finds every skill, plugin and MCP server on your machine, checks them for problems, and shows what your sessions cost. Skill checks run locally, with no LLM calls. I co-created it and have written <!-- live:megatron_commits -->381<!-- /live --> of its commits.
 
-## Currently
+**Latest release:** <!-- live:megatron_version --><a href="https://github.com/Megatron-HQ/Megatron/releases/tag/v0.8.2">v0.8.2</a><!-- /live -->, <!-- live:megatron_released -->Dec 30, 2026<!-- /live --> · **<!-- live:megatron_release_count -->20<!-- /live --> releases** since <!-- live:megatron_first_release -->Nov 8, 2026<!-- /live --> · macOS and Windows<br>
+Electron, React, TypeScript, SQLite
 
-```console
-$ cat now.md
+<a href="https://www.getmegatron.app/"><img src="./assets/megatron-app.png" width="100%" alt="Megatron listing Claude Code skills with their lint status, source, token estimate and number of uses"></a>
 
-▸ building   Megatron  —  desktop control center for Claude Code skills
-             Electron 39 + React 19 + SQLite, local-first linter & indexer
-▸ shipping   PingBack  —  desktop alerts for AI coding agents (npm: pingback-cli)
-             background monitor alerting when Claude Code needs attention
-▸ open to    AI/ML · GenAI · Data Engineering roles (US, full-time)
-```
+## Selected work
 
+<table>
+<tr>
+<td width="50%" valign="top">
 
+**[LedgerFlow](https://github.com/vijaysai1102/LedgerFlow)**
 
-## Tech Stack
+A simulated digital bank with a double-entry ledger and transfers that are safe to retry. Under a 25-user load test, I cut p95 for transaction history **from <!-- live:ledgerflow_before -->18.1s<!-- /live --> to <!-- live:ledgerflow_after -->0.55s<!-- /live -->**.
 
-**GenAI & LLM Systems**
+<sub>Java, Spring Boot, Kafka, PostgreSQL, React<br>Updated <!-- live:ledgerflow_updated -->Dec 23, 2026<!-- /live --></sub>
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-334155?style=flat-square)
-![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent%20Systems-334155?style=flat-square)
-![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-1F2937?style=flat-square&logo=anthropic&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq%20%2F%20Llama-334155?style=flat-square)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1F2937?style=flat-square&logo=huggingface&logoColor=FFD21E)
-![Vector DBs](https://img.shields.io/badge/Vector%20DBs%20%C2%B7%20ChromaDB-334155?style=flat-square)
+</td>
+<td width="50%" valign="top">
 
-**Machine Learning & Deep Learning**
+**[FulfillOps](https://github.com/vijaysai1102/FulfillOps)**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-334155?style=flat-square)
-![PyMC](https://img.shields.io/badge/PyMC%20%C2%B7%20Bayesian-334155?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+Order, stock and shipment management across warehouses. **<!-- live:fulfillops_services -->Six<!-- /live --> services** coordinate through Kafka, and a saga keeps orders and stock consistent when one of them crashes.
 
-**Data Engineering**
+<sub>Java, Spring Boot, Kafka, Redis, Kubernetes, React<br>Updated <!-- live:fulfillops_updated -->Dec 23, 2026<!-- /live --></sub>
 
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Cloud, MLOps & Tooling**
+**[F1 Regulations RAG](https://github.com/vijaysai1102/F1_Spec_RAG_Agent)** · [demo](https://f1-spec-rag-agent.streamlit.app/)
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+Answers questions about Formula 1's technical rules and **cites the official PDF page**. Covers <!-- live:f1_rulebooks -->2026 (Issue 21) and 2027 (Issue 4)<!-- /live -->.
 
-## GitHub Activity
+<sub>Python, LangChain, Gemini, ChromaDB<br>Updated <!-- live:f1_updated -->Dec 9, 2026<!-- /live --></sub>
 
-<div align="center">
+</td>
+<td width="50%" valign="top">
 
-<img src="./assets/activity-graph.svg" alt="Contribution activity graph for vijaysai1102" width="100%" />
+**[Living Campus](https://github.com/vijaysai1102/Living-Campus)** · [demo](https://vijaysai1102-ai-npc-agent-app-fjs6j1.streamlit.app/)
 
-<img src="./assets/metrics.svg" alt="Most used languages and code volume, generated daily in this repository" width="480" />
+A campus where AI characters remember you between sessions and gossip about you. Each one tracks **<!-- live:campus_emotions -->6<!-- /live --> emotions and <!-- live:campus_relationships -->4<!-- /live --> relationship scores** that change how it replies.
 
-</div>
+<sub>Python, Groq, SQLite, Streamlit<br>Updated <!-- live:campus_updated -->Dec 7, 2026<!-- /live --></sub>
 
-## 🐍 Contribution Snake
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
+**[PneumoNet](https://github.com/vijaysai1102/Biomedical_Image_Classifier)** · [demo](https://huggingface.co/spaces/Vijaysai16/pneumonet)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vijaysai1102/vijaysai1102/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vijaysai1102/vijaysai1102/output/github-snake.svg"/>
-  <img alt="github-snake" src="https://raw.githubusercontent.com/vijaysai1102/vijaysai1102/output/github-snake.svg"/>
-</picture>
+Detects pneumonia in chest X-rays with **<!-- live:pneumonet_recall -->98.2%<!-- /live --> recall** on the test set, and highlights the image regions behind each prediction.
 
-</div>
+<sub>PyTorch, ResNet50, Grad-CAM, SHAP, LIME<br>Updated <!-- live:pneumonet_updated -->Apr 26, 2026<!-- /live --></sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[PingBack](https://github.com/vijaysai1102/PingBack)** · [npm](https://www.npmjs.com/package/pingback-cli)
+
+Sends a desktop alert when Claude Code is waiting for you, on Windows and macOS. **<!-- live:pingback_version -->v0.1.0<!-- /live --> on npm** as `pingback-cli`.
+
+<sub>TypeScript, Node.js<br>Updated <!-- live:pingback_updated -->Dec 7, 2026<!-- /live --></sub>
+
+</td>
+</tr>
+</table>
+
+## Open source
+
+Merged into [Orca](https://github.com/stablyai/orca), an app for running coding agents side by side (<!-- live:orca_stars -->223k<!-- /live --> stars):
+
+<!-- live:orca_pull_requests -->
+- [fix(ssh): say when a ProxyCommand or jump host is why SSH failed](https://github.com/stablyai/orca/pull/80914)
+- [fix(bots): keep activity in place when selecting an item title](https://github.com/stablyai/orca/pull/68909)
+<!-- /live -->
+
+## Stack
+
+**AI and ML:** LLM agents, RAG, MCP, LangChain, LangGraph, PyTorch, scikit-learn, XGBoost<br>
+**Full stack:** TypeScript, React, Next.js, Node.js, Python, FastAPI, Java, Spring Boot, Electron<br>
+**Data:** SQL, PostgreSQL, Snowflake, BigQuery, Kafka, Spark, dbt, Airflow, Redis, Pinecone<br>
+**Cloud and delivery:** AWS, Google Cloud, Docker, Kubernetes, GitHub Actions
 
 ## Education
 
-**M.S. Computer Science** · University of North Texas, Denton TX · *Graduated May 2026* · **GPA 4.0 / 4.0**
-
-Certifications: Model Context Protocol (MCP) — Hands-On with Agentic AI · Machine Learning with Python: Foundations · ETL in Python and SQL
-
-## Let's Talk
-
-I'm available immediately for full-time **AI / Machine Learning Engineer**, **GenAI Engineer**, and **Data Engineer** roles in the US, and open to relocation. The fastest way to reach me is email — I reply to everything.
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/vijaysaichigullapally1@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vijaysaichigullapally1@gmail.com)
-
-<sub>
-
-*Building AI systems that run without me.*
-
-![Profile views](https://komarev.com/ghpvc/?username=vijaysai1102&style=flat-square&color=475569&label=Profile%20views&abbreviated=true)
-
-</sub>
-
-</div>
-
-
+**M.S. Computer Science**, University of North Texas, 2026. GPA 4.0/4.0.<br>
+**B.Tech Computer Science and Engineering**, Mahatma Gandhi Institute of Technology, 2024. Founded CODE-MGIT, the institute's coding club.

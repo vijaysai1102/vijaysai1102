@@ -1,0 +1,59 @@
+name: Update README
+
+on:
+  # Sent by a project repository right after a push or release.
+  repository_dispatch:
+    types: [project-updated]
+  # Backup for missed events. GitHub can start scheduled runs late.
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "scripts/update_readme.py"
+      - "tests/test_update_readme.py"
+      - ".github/workflows/update-readme.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-readme
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run tests
+        if: github.event_name == 'push'
+        run: python -m unittest discover -s tests
+
+      # Scheduled runs only warn, so one broken source cannot send a failure email every 15 minutes.
+      - name: Refresh live values
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_readme.py ${{ github.event_name != 'schedule' && '--strict' || '' }}
+
+      # Runs after a strict failure too: the values that could be read are still worth publishing.
+      - name: Commit if changed
+        if: ${{ !cancelled() }}
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update live project details" -- README.md
+          git pull --rebase
+          git push
