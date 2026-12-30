@@ -32,6 +32,7 @@ REQUEST_TIMEOUT_SECONDS = 15
 REQUEST_ATTEMPTS = 3
 RELEASES_PER_PAGE = 100
 LISTED_PULL_REQUESTS = 5
+RECENT_COMMITS = 30
 LOAD_TEST_USERS = 25
 MILLISECONDS_PER_SECOND = 1000
 NUMBER_WORDS = ("Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten")
@@ -202,6 +203,14 @@ def list_pull_requests(search_result: dict) -> dict[str, str]:
     return {"orca_pull_requests": "\n" + "\n".join(lines) + "\n"}
 
 
+def latest_project_change(commits: list[dict]) -> str:
+    """Date the newest commit that changed the project itself, not only its automation."""
+    for entry in commits:
+        if not entry["commit"]["message"].startswith("ci:"):
+            return format_date(entry["commit"]["committer"]["date"])
+    raise SourceError(f"no project change in the last {len(commits)} commits")
+
+
 def escape_markdown(text: str) -> str:
     return re.sub(r"([\\\[\]*_`|])", r"\\\1", html.escape(text, quote=False))
 
@@ -232,8 +241,8 @@ def pingback_version() -> dict[str, str]:
 
 
 def last_commit(key: str, repository: str) -> dict[str, str]:
-    commits = fetch_json(f"repos/{OWNER}/{repository}/commits?per_page=1")
-    return {key: format_date(commits[0]["commit"]["committer"]["date"])}
+    commits = fetch_json(f"repos/{OWNER}/{repository}/commits?per_page={RECENT_COMMITS}")
+    return {key: latest_project_change(commits)}
 
 
 SOURCES = {

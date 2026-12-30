@@ -66,6 +66,15 @@ class ParserTests(unittest.TestCase):
         readme = "feed, and roughly 1,300 Ashby, Lever\ntypical run sees 85–90k live postings."
         self.assertEqual(updater.parse_job_boards(readme), {"scanner_boards": "1,300", "scanner_postings": "85k+"})
 
+    def test_project_date_skips_automation_commits(self):
+        def commit(message: str, date: str) -> dict:
+            return {"commit": {"message": message, "committer": {"date": date}}}
+
+        commits = [commit("ci: notify", "2026-12-30T04:00:00Z"), commit("Fix demo", "2026-04-26T06:21:02Z")]
+        self.assertEqual(updater.latest_project_change(commits), "Apr 26, 2026")
+        with self.assertRaises(updater.SourceError):
+            updater.latest_project_change(commits[:1])
+
     def test_recall_comes_from_the_resnet_row(self):
         readme = "| Baseline CNN | 74% | ~82% | ~88% | ~85% |\n| ResNet50 (fine-tuned) | 92% | 90.5% | 98.2% | 94.2% |\n"
         self.assertEqual(updater.parse_recall(readme), {"pneumonet_recall": "98.2%"})
