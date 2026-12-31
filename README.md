@@ -18,7 +18,7 @@ Email me: [vijaysaichigullapally1@gmail.com](mailto:vijaysaichigullapally1@gmail
 
 <a href="https://www.getmegatron.app/"><img src="./assets/megatron-app.png" width="100%" alt="Megatron listing Claude Code skills with their lint status, source, token estimate and number of uses"></a>
 
-**Latest release:** <!-- live:megatron_version --><a href="https://github.com/Megatron-HQ/Megatron/releases/tag/v0.9.0">v0.9.0</a><!-- /live -->, <!-- live:megatron_released -->Dec 30, 2026<!-- /live --> · **<!-- live:megatron_release_count -->21<!-- /live --> releases** since <!-- live:megatron_first_release -->Nov 8, 2026<!-- /live --> · **<!-- live:megatron_commits -->395<!-- /live --> commits** by me · **50+ users** on macOS and Windows<br>
+**Latest release:** <!-- live:megatron_version --><a href="https://github.com/Megatron-HQ/Megatron/releases/tag/v0.9.0">v0.9.0</a><!-- /live -->, <!-- live:megatron_released -->Dec 30, 2026<!-- /live --> · **<!-- live:megatron_release_count -->21<!-- /live --> releases** since <!-- live:megatron_first_release -->Nov 8, 2026<!-- /live --> · **<!-- live:megatron_commits -->413<!-- /live --> commits** by me · **50+ users** on macOS and Windows<br>
 Electron, React, TypeScript, SQLite · [Website](https://www.getmegatron.app/) · [Source](https://github.com/Megatron-HQ/Megatron)
 
 ## Selected work
@@ -123,7 +123,7 @@ Tells you when Claude Code is waiting, so a long task doesn't sit idle while you
 
 ## Open source
 
-Merged into [Orca](https://github.com/stablyai/orca), an app for running coding agents side by side (<!-- live:orca_stars -->225k<!-- /live --> stars):
+Merged into [Orca](https://github.com/stablyai/orca), an app for running coding agents side by side (<!-- live:orca_stars -->226k<!-- /live --> stars):
 
 <!-- live:orca_pull_requests -->
 - [fix(ssh): say when a ProxyCommand or jump host is why SSH failed](https://github.com/stablyai/orca/pull/80914)
