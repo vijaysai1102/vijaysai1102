@@ -18,7 +18,7 @@ Email me: [vijaysaichigullapally1@gmail.com](mailto:vijaysaichigullapally1@gmail
 
 <a href="https://www.getmegatron.app/"><img src="./assets/megatron-app.png" width="100%" alt="Megatron listing Claude Code skills with their lint status, source, token estimate and number of uses"></a>
 
-**Latest release:** <!-- live:megatron_version --><a href="https://github.com/Megatron-HQ/Megatron/releases/tag/v0.11.0">v0.11.0</a><!-- /live -->, <!-- live:megatron_released -->Dec 31, 2026<!-- /live --> · **<!-- live:megatron_release_count -->22<!-- /live --> releases** since <!-- live:megatron_first_release -->Nov 8, 2026<!-- /live --> · **<!-- live:megatron_commits -->428<!-- /live --> commits** by me · **50+ users** on macOS and Windows<br>
+**Latest release:** <!-- live:megatron_version --><a href="https://github.com/Megatron-HQ/Megatron/releases/tag/v0.11.0">v0.11.0</a><!-- /live -->, <!-- live:megatron_released -->Dec 31, 2026<!-- /live --> · **<!-- live:megatron_release_count -->22<!-- /live --> releases** since <!-- live:megatron_first_release -->Nov 8, 2026<!-- /live --> · **<!-- live:megatron_commits -->437<!-- /live --> commits** by me · **50+ users** on macOS and Windows<br>
 Electron, React, TypeScript, SQLite · [Website](https://www.getmegatron.app/) · [Source](https://github.com/Megatron-HQ/Megatron)
 
 ## Selected work
