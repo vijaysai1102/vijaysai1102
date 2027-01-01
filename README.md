@@ -123,7 +123,7 @@ Tells you when Claude Code is waiting, so a long task doesn't sit idle while you
 
 ## Open source
 
-Merged into [Orca](https://github.com/stablyai/orca), an app for running coding agents side by side (<!-- live:orca_stars -->228k<!-- /live --> stars):
+Merged into [Orca](https://github.com/stablyai/orca), an app for running coding agents side by side (<!-- live:orca_stars -->229k<!-- /live --> stars):
 
 <!-- live:orca_pull_requests -->
 - [fix(ssh): say when a ProxyCommand or jump host is why SSH failed](https://github.com/stablyai/orca/pull/80914)
