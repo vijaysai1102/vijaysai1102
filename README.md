@@ -18,7 +18,7 @@ Email me: [vijaysaichigullapally1@gmail.com](mailto:vijaysaichigullapally1@gmail
 
 <a href="https://www.getmegatron.app/"><img src="./assets/megatron-app.png" width="100%" alt="Megatron’s Overview with sample data: 9 problems and 8 suggestions in a Claude Code setup, such as a skipped agent, a credential written in a configuration file and a hook whose script is missing"></a>
 
-**Latest release:** <!-- live:megatron_version --><a href="https://github.com/Megatron-HQ/Megatron/releases/tag/v0.12.0">v0.12.0</a><!-- /live -->, <!-- live:megatron_released -->Jan 1, 2027<!-- /live --> · **<!-- live:megatron_release_count -->23<!-- /live --> releases** since <!-- live:megatron_first_release -->Nov 8, 2026<!-- /live --> · **<!-- live:megatron_commits -->442<!-- /live --> commits** by me · **50+ users** on macOS and Windows<br>
+**Latest release:** <!-- live:megatron_version --><a href="https://github.com/Megatron-HQ/Megatron/releases/tag/v0.13.0">v0.13.0</a><!-- /live -->, <!-- live:megatron_released -->Jan 2, 2027<!-- /live --> · **<!-- live:megatron_release_count -->24<!-- /live --> releases** since <!-- live:megatron_first_release -->Nov 8, 2026<!-- /live --> · **<!-- live:megatron_commits -->464<!-- /live --> commits** by me · **50+ users** on macOS and Windows<br>
 Electron, React, TypeScript, SQLite · [Website](https://www.getmegatron.app/) · [Source](https://github.com/Megatron-HQ/Megatron)
 
 ## Selected work
