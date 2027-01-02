@@ -14,9 +14,9 @@ Email me: [vijaysaichigullapally1@gmail.com](mailto:vijaysaichigullapally1@gmail
 
 ## Megatron
 
-**A desktop control center for Claude Code.** I use Claude Code every day, and my setup kept growing. I wanted one place to see what I had, what was broken and what it was costing me, so I co-founded Megatron.
+**A desktop control center for Claude Code skills, agents, plugins, MCP servers, settings and usage.** I use Claude Code every day, and my setup kept growing. I wanted one place to see what I had, what was broken and what it was costing me, so I co-founded Megatron.
 
-<a href="https://www.getmegatron.app/"><img src="./assets/megatron-app.png" width="100%" alt="Megatron listing Claude Code skills with their lint status, source, token estimate and number of uses"></a>
+<a href="https://www.getmegatron.app/"><img src="./assets/megatron-app.png" width="100%" alt="Megatron’s Overview with sample data: 9 problems and 8 suggestions in a Claude Code setup, such as a skipped agent, a credential written in a configuration file and a hook whose script is missing"></a>
 
 **Latest release:** <!-- live:megatron_version --><a href="https://github.com/Megatron-HQ/Megatron/releases/tag/v0.12.0">v0.12.0</a><!-- /live -->, <!-- live:megatron_released -->Jan 1, 2027<!-- /live --> · **<!-- live:megatron_release_count -->23<!-- /live --> releases** since <!-- live:megatron_first_release -->Nov 8, 2026<!-- /live --> · **<!-- live:megatron_commits -->440<!-- /live --> commits** by me · **50+ users** on macOS and Windows<br>
 Electron, React, TypeScript, SQLite · [Website](https://www.getmegatron.app/) · [Source](https://github.com/Megatron-HQ/Megatron)
